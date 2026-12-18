@@ -1,2 +1,9 @@
-# birthday-wish-app
-An installable mobile birthday candle-blowing game
+# 生日许愿蛋糕 🎂
+
+纯前端、零依赖的生日互动小游戏：写下名字 → 点亮蜡烛 → 吹灭许愿 → 切蛋糕收祝福卡。
+
+- 单文件 `index.html`，不联网、不依赖任何外部资源，双击即可在浏览器打开
+- 手机与电脑自适应
+- 在线访问：https://xianyu211der.github.io/birthday-wish-app/
+
+愿所求皆如愿，所行化坦途。
